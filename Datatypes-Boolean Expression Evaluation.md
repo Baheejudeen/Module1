@@ -27,4 +27,8 @@ print("d:",d)
 ```
 ## Output
 <img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/edaa06fb-ed91-4d2d-8165-3d7445f20d09" />
+
 ## Result
+Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
+
+
